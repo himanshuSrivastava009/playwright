@@ -1,0 +1,23 @@
+# Core test framework
+pytest
+
+# Playwright integration for Pytest
+pytest-playwright
+
+# Parallel test execution
+pytest-xdist
+
+# HTML test report
+pytest-html
+
+# Read configuration values from .env files
+python-dotenv
+
+# Read YAML test data and configuration
+PyYAML
+
+# Better logging output
+loguru
+
+# Generate fake test data
+Faker

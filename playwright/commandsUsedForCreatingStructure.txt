@@ -1,0 +1,42 @@
+mkdir -p \
+config \
+pages \
+components \
+tests/smoke \
+tests/regression \
+test_data \
+utils \
+reports \
+screenshots \
+.github/workflows
+
+touch \
+README.md \
+requirements.txt \
+pytest.ini \
+.gitignore \
+.env.example \
+config/__init__.py \
+config/settings.py \
+pages/__init__.py \
+pages/base_page.py \
+pages/login_page.py \
+pages/dashboard_page.py \
+components/__init__.py \
+components/header_component.py \
+components/navigation_component.py \
+tests/__init__.py \
+tests/conftest.py \
+tests/smoke/__init__.py \
+tests/smoke/test_login.py \
+tests/regression/__init__.py \
+tests/regression/test_dashboard.py \
+test_data/users.json \
+test_data/login_data.json \
+utils/__init__.py \
+utils/logger.py \
+utils/data_reader.py \
+utils/screenshot_helper.py \
+reports/.gitkeep \
+screenshots/.gitkeep \
+.github/workflows/playwright-tests.yml
